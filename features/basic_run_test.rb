@@ -46,7 +46,8 @@ describe "The Phew application" do
     _(latin.get_action_name(0)).must_equal "click"
     latin.do_action 0
 
-    _(textbox.get_text(0, 100)).must_equal "The quick brown fox jumps over the lazy dog."
+    _(textbox.get_text(0, 100))
+      .must_equal "The wizard quickly jinxed the gnomes before they vaporized."
 
     frame.find_role(:menu_item, /Quit/).do_action 0
     status = @driver.cleanup
