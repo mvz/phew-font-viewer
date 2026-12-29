@@ -29,13 +29,4 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency "gir_ffi-gtk", "~> 0.19.0"
   spec.add_dependency "gir_ffi-pango", "~> 0.1.0"
-
-  spec.add_development_dependency "atspi_app_driver", "~> 0.11.0"
-  spec.add_development_dependency "minitest", "~> 6.0"
-  spec.add_development_dependency "rake", "~> 13.0"
-  spec.add_development_dependency "rake-manifest", "~> 0.2.0"
-  spec.add_development_dependency "rubocop", "~> 1.76"
-  spec.add_development_dependency "rubocop-minitest", "~> 0.42.0"
-  spec.add_development_dependency "rubocop-packaging", "~> 0.6.0"
-  spec.add_development_dependency "rubocop-performance", "~> 1.25"
 end
